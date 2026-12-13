@@ -56,7 +56,7 @@ A **croissant progress bar** moves forward with every food stop. It shows no per
 
 ## Design
 
-**Pop comic maximalism** on the quest screens, and a **royal welcome** on the invitation screen: saturated pink and yellow on near-black, thick 4 px black borders, solid shadows, halftone dots and comic animations (stamp, burst, shatter).
+**Pop comic maximalism** on the quest screens, and a **royal welcome** on the invitation screen: saturated pink and yellow on near-black, thick 4 px black borders, solid shadows, halftone dots and comic animations (stamp, burst, shatter). I directed the visual style; the illustrations were generated with ChatGPT.
 | | |
 | --- | --- |
 | Fonts | Rubik, Frank Ruhl Libre, Bangers (comic lettering) |
