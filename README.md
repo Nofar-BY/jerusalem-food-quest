@@ -63,11 +63,14 @@ A **croissant progress bar** moves forward with every food stop. It shows no per
 | Colors | `#1a1a1a` background, `#FF3D7A` pink, `#FFD23F` yellow |
 | Direction | Hebrew, right-to-left, designed for a phone held in one hand while walking through a market |
 
-<!-- SCREENSHOTS: add 3-4 images here, without the birthday girl's portrait or the real selfie -->
-<!-- ![Bourekas crime scene](screenshots/bourekas.png) -->
-<!-- ![Stomach status check](screenshots/stomach-check.png) -->
-<!-- ![Coffee battery](screenshots/coffee.png) -->
-<!-- ![Mission complete](screenshots/complete.png) -->
+<table>
+<tr>
+<td align="center"><img src="screenshots/opening-choice-locked.png" width="200" alt="Opening dish choice locked"><br><sub>Opening dish – choice locked</sub></td>
+<td align="center"><img src="screenshots/knafeh-approved.png" width="200" alt="Knafeh meeting approved"><br><sub>Knafeh – meeting approved</sub></td>
+<td align="center"><img src="screenshots/bourekas-case-closed.png" width="200" alt="Bourekas crime scene closed"><br><sub>Bourekas – case closed</sub></td>
+<td align="center"><img src="screenshots/arayes-unlocked.png" width="200" alt="Arayes hot content unlocked"><br><sub>Arayes – content unlocked</sub></td>
+</tr>
+</table>
 
 ## How it works
 
@@ -85,6 +88,17 @@ A **croissant progress bar** moves forward with every food stop. It shows no per
 | Participant | A private link with a session token | The real quest, saved on the server |
 | Public preview | The plain link, with no token | Nothing – state lives only in the browser |
 | Admin test | The admin panel | A separate test state, so testing never touches the real quest |
+
+The admin panel creates a private invitation link for each participant, shows the saved state of every session, and can trigger, solve or reset the secret gift for testing.
+
+![The quest screen next to the admin test panel: jump to any screen, switch route A or B, reset single stops, and trigger the secret gift on demand](screenshots/admin-test-panel.png)
+
+<table>
+<tr>
+<td align="center"><img src="screenshots/admin-invite-links.png" width="300" alt="Admin: private invitation links"><br><sub>Private invitation links (link blurred)</sub></td>
+<td align="center"><img src="screenshots/admin-gift-test.png" width="300" alt="Admin: secret gift test controls"><br><sub>Secret gift test controls</sub></td>
+</tr>
+</table>
 
 **Server functions**
 
